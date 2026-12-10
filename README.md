@@ -46,6 +46,27 @@ Edgewise is not on the Play Store. You install the APK file yourself.
 4. **Play Protect** may warn that the app is unknown: tap **More details › Install anyway**. This is
    normal for any app from outside the Play Store.
 
+### The install failed?
+
+If Android says the app was not installed, even after **Install anyway**:
+
+- **An older Edgewise is already on the phone**, for example a test version someone sent you. It was signed
+  with a different key, so Android refuses to replace it (“App not installed”, “conflicts with an existing
+  package”). Uninstall it first, then install again. To keep its settings, open the old app first and use
+  Home › ⋮ › Export settings.
+- **Play Protect blocked it.** Play Protect is wary of apps installed by hand that use the accessibility
+  service, which Edgewise needs to draw on the edge. Open the Play Store app, tap your profile picture ›
+  Play Protect › ⚙ and turn off **Scan apps with Play Protect**. Install Edgewise, then turn scanning back on.
+- **Samsung's Auto Blocker** stops installs from outside the Galaxy Store and the Play Store. Go to Settings ›
+  Security and privacy › Auto Blocker, turn it off, install, then turn it back on.
+- **Xiaomi, Redmi or Poco:** let the security scan finish, then tap **Install**. If it still refuses, open the
+  APK from the Files app rather than from a chat app.
+- **The file came through a chat app** (WhatsApp, Messenger…). These apps sometimes rename or damage APK files.
+  Download it from [the releases page](https://github.com/hamouzIIpseity/edgewise-releases/releases/latest)
+  instead.
+
+Still stuck? [Open an issue](https://github.com/hamouzIIpseity/edgewise-releases/issues/new/choose) with your phone model and the exact message.
+
 ## Set up
 
 Open Edgewise. The **Getting started** card on the home screen walks you through each step.
@@ -74,9 +95,9 @@ install it over the old one. Your settings stay.
 To be told about new versions automatically, add this page to
 [Obtainium](https://obtainium.imranr.dev): `https://github.com/hamouzIIpseity/edgewise-releases`.
 
-- **If Android refuses the update** (“conflicts with an existing package”), contact the person who
-  shared Edgewise with you before uninstalling. Uninstalling erases your settings unless you exported
-  them first (Home › ⋮ › Export settings).
+- **If Android refuses the update** (“conflicts with an existing package”), your copy was signed with
+  another key. Export your settings first (Home › ⋮ › Export settings), uninstall, install the new APK,
+  then import them.
 - **After an update,** some phones turn the accessibility service off. If the glows stop, turn it
   back on from **Getting started**.
 
@@ -89,8 +110,8 @@ with a `.sha256` file. To check that the download is intact, compare it with
 
 ## Something doesn't work
 
-Go to Home › **⋮** › **Copy the diagnostic** and paste it in a message to the person who shared Edgewise
-with you, with what you were doing. The diagnostic holds the phone model, the Android and Edgewise
+Go to Home › **⋮** › **Copy the diagnostic**, then [open an issue](https://github.com/hamouzIIpseity/edgewise-releases/issues/new/choose), paste the diagnostic
+and say what you were doing. The diagnostic holds the phone model, the Android and Edgewise
 versions and the app's log. It never contains your notifications.
 
 ## Uninstall
@@ -148,6 +169,28 @@ Edgewise ne vient pas du Play Store : on installe le fichier APK à la main.
 4. **Play Protect** peut avertir d'une appli inconnue : touchez **Plus de détails › Installer quand
    même**. C'est normal pour toute appli hors Play Store.
 
+### L'installation a échoué ?
+
+Si Android dit que l'application n'a pas été installée, même après **Installer quand même** :
+
+- **Une ancienne version d'Edgewise est déjà sur le téléphone**, par exemple une version de test qu'on vous a
+  envoyée. Elle est signée avec une autre clé, donc Android refuse de la remplacer (« Application non
+  installée », « conflit avec un paquet existant »). Désinstallez-la d'abord, puis réinstallez. Pour garder
+  ses réglages, ouvrez d'abord l'ancienne appli : Accueil › ⋮ › Exporter les réglages.
+- **Play Protect l'a bloquée.** Play Protect se méfie des applis installées à la main qui utilisent le service
+  d'accessibilité, dont Edgewise a besoin pour dessiner sur le bord. Ouvrez le Play Store, touchez votre photo
+  de profil › Play Protect › ⚙ et coupez **Analyser les applis avec Play Protect**. Installez Edgewise, puis
+  réactivez l'analyse.
+- **Le « Blocage automatique » de Samsung** empêche les installations hors Galaxy Store et Play Store.
+  Paramètres › Sécurité et confidentialité › Blocage automatique : coupez-le, installez, puis réactivez-le.
+- **Xiaomi, Redmi ou Poco :** laissez l'analyse de sécurité se terminer, puis touchez **Installer**. Si ça
+  refuse encore, ouvrez l'APK depuis l'appli Fichiers plutôt que depuis une messagerie.
+- **Le fichier est passé par une messagerie** (WhatsApp, Messenger…). Ces applis renomment ou abîment parfois
+  les APK. Téléchargez-le plutôt depuis
+  [la page des versions](https://github.com/hamouzIIpseity/edgewise-releases/releases/latest).
+
+Toujours bloqué ? [Ouvrez un ticket](https://github.com/hamouzIIpseity/edgewise-releases/issues/new/choose) avec le modèle du téléphone et le message exact.
+
 ## Mise en route
 
 Ouvrez Edgewise : la carte **Mise en route** de l'Accueil vous guide pas à pas.
@@ -177,9 +220,9 @@ installez-le par-dessus l'ancien : vos réglages restent.
 Pour être prévenu tout seul des nouvelles versions, ajoutez cette page dans
 [Obtainium](https://obtainium.imranr.dev) : `https://github.com/hamouzIIpseity/edgewise-releases`.
 
-- **Si Android refuse la mise à jour** (« conflit avec un paquet existant »), prévenez la personne qui
-  vous a partagé Edgewise avant de désinstaller. Désinstaller efface les réglages, sauf si vous les
-  avez exportés avant (Accueil › ⋮ › Exporter les réglages).
+- **Si Android refuse la mise à jour** (« conflit avec un paquet existant »), votre copie est signée
+  avec une autre clé. Exportez d'abord vos réglages (Accueil › ⋮ › Exporter les réglages), désinstallez,
+  installez le nouvel APK, puis importez-les.
 - **Après une mise à jour,** certains téléphones coupent le service d'accessibilité. Si les lueurs ne
   s'allument plus, réactivez-le depuis la **Mise en route**.
 
@@ -192,8 +235,8 @@ fichier `.sha256`. Pour vérifier que le téléchargement est intact, comparez-l
 
 ## Quelque chose ne marche pas
 
-Accueil › **⋮** › **Copier le diagnostic**, puis collez-le dans un message à la personne qui vous a
-partagé Edgewise, avec ce que vous faisiez. Le diagnostic contient le modèle du téléphone, les
+Accueil › **⋮** › **Copier le diagnostic**, puis [ouvrez un ticket](https://github.com/hamouzIIpseity/edgewise-releases/issues/new/choose), collez le diagnostic
+et dites ce que vous faisiez. Le diagnostic contient le modèle du téléphone, les
 versions d'Android et d'Edgewise et le journal de l'app, jamais le contenu de vos notifications.
 
 ## Désinstaller
