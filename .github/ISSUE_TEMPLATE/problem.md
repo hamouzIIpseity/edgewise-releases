@@ -1,7 +1,7 @@
 ---
 name: Something doesn't work / Quelque chose ne marche pas
 about: Install, glows, shortcuts, bubbles… / Installation, lueurs, raccourcis, bulles…
-labels: help
+labels: question
 ---
 
 <!-- English or French, as you like. / En anglais ou en français, comme vous voulez.

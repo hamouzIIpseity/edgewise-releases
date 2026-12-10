@@ -129,9 +129,10 @@ versions and the app's log. It never contains your notifications.
 
 ## Uninstall
 
-1. **First**, if you turned on **Hide banners**, turn it off in Edgewise or unlink the companion
-   device. If you skip this, the apps that had a glow stay without banners after you uninstall, and
-   you have to turn their banners back on one by one in their notification settings.
+1. **First**, if you paired a device under Hide banners › **Never see them at all**, tap **Unpair the
+   device** in Edgewise (or turn off **Hide banners**). If you skip this, the apps that had a glow stay
+   without banners after you uninstall, and you have to turn their banners back on one by one in their
+   notification settings. Without a paired device, there is nothing to undo.
 2. Then go to Settings › Apps › Edgewise › Uninstall.
 
 ---
@@ -271,7 +272,8 @@ versions d'Android et d'Edgewise et le journal de l'app, jamais le contenu de vo
 
 ## Désinstaller
 
-1. **D'abord**, si vous avez activé **Masquer les bannières**, coupez-le dans Edgewise ou déliez
-   l'appareil associé. Sinon, les apps qui avaient une lueur restent sans bannière après la
-   désinstallation, et il faut les remettre une par une dans leurs réglages de notification.
+1. **D'abord**, si vous avez associé un appareil dans Masquer les bannières › **Ne plus les voir du
+   tout**, touchez **Délier l'appareil** dans Edgewise (ou coupez **Masquer les bannières**). Sinon, les
+   apps qui avaient une lueur restent sans bannière après la désinstallation, et il faut les remettre une
+   par une dans leurs réglages de notification. Sans appareil associé, il n'y a rien à défaire.
 2. Ensuite : Paramètres › Applis › Edgewise › Désinstaller.
