@@ -40,7 +40,7 @@ anything by itself. There is no account, no ads and no tracking.
 | Modify system settings (optional) | Asked only for brightness or auto-rotate shortcuts. |
 
 Only what you choose to share leaves the phone: a settings file you export (it can hold call-panel names and
-numbers), a diagnostic you copy, or what you send to an automation app.
+numbers, and your rules' keywords), a diagnostic you copy, or what you send to an automation app.
 
 ## Install (about 5 minutes)
 
@@ -74,7 +74,8 @@ If Android says the app was not installed, even after **Install anyway**:
   Download it from [the releases page](https://github.com/hamouzIIpseity/edgewise-releases/releases/latest)
   instead, opened in Chrome. The file is about 3.5 MB; a much smaller one is broken.
 - **A copy hides in another profile** (Secure Folder, Second Space, a work profile). Uninstall it there too.
-- If Play Protect blocks the install with no **Install anyway** option, it cannot be bypassed on that phone.
+- If the install is still refused with Play Protect scanning turned off (see above), Edgewise cannot be
+  installed on that phone.
 
 Still stuck? [Open an issue](https://github.com/hamouzIIpseity/edgewise-releases/issues/new/choose) with your phone model and a screenshot of the message.
 
@@ -176,7 +177,7 @@ rien envoyer de lui-même. Il n'y a ni compte, ni pub, ni traqueur.
 | Modifier les paramètres système (facultatif) | Demandé seulement pour les raccourcis de luminosité ou de rotation. |
 
 Seul ce que vous choisissez de partager quitte le téléphone : un fichier de réglages que vous exportez (il
-peut contenir les noms et numéros d'un panneau d'appel), un diagnostic que vous copiez, ou ce que vous
+peut contenir les noms et numéros d'un panneau d'appel, et les mots-clés de vos règles), un diagnostic que vous copiez, ou ce que vous
 envoyez à une app d'automatisation.
 
 ## Installer (cinq minutes environ)
@@ -215,8 +216,8 @@ Si Android dit que l'application n'a pas été installée, même après **Instal
   dans Chrome. Le fichier fait environ 3,5 Mo ; s'il est beaucoup plus petit, il est abîmé.
 - **Une copie se cache dans un autre profil** (Dossier sécurisé, Second espace, profil pro). Désinstallez-la
   là aussi.
-- Si Play Protect bloque l'installation sans proposer **Installer quand même**, on ne peut pas passer outre
-  sur ce téléphone.
+- Si l'installation est encore refusée avec l'analyse Play Protect coupée (voir plus haut), Edgewise ne
+  peut pas s'installer sur ce téléphone.
 
 Toujours bloqué ? [Ouvrez un ticket](https://github.com/hamouzIIpseity/edgewise-releases/issues/new/choose) avec le modèle du téléphone et une capture d'écran du message.
 
