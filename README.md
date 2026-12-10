@@ -29,9 +29,18 @@ zones along the edge of the screen.
 
 ## Privacy
 
-Edgewise **cannot use the Internet**: it does not ask Android for that permission, so nothing can
-leave your phone. There is no account, no ads and no tracking. It reads your notifications only to
-show them on the edge.
+Edgewise **cannot use the Internet**: it does not ask Android for that permission, so it cannot send
+anything by itself. There is no account, no ads and no tracking.
+
+| What Edgewise uses | Why |
+|---|---|
+| Notification access | Reads each notification (app, sender, text) to light the edge and show the message. Nothing is kept unless you turn on History, which stays on the phone. |
+| Accessibility service | Draws the glows over other apps, runs your shortcut actions and slides away the banners of apps that glow. It reads where windows are, not what you type or read. |
+| Phone and contacts (optional) | Asked only if you set up a call panel or a call shortcut. |
+| Modify system settings (optional) | Asked only for brightness or auto-rotate shortcuts. |
+
+Only what you choose to share leaves the phone: a settings file you export (it can hold call-panel names and
+numbers), a diagnostic you copy, or what you send to an automation app.
 
 ## Install (about 5 minutes)
 
@@ -63,19 +72,22 @@ If Android says the app was not installed, even after **Install anyway**:
   APK from the Files app rather than from a chat app.
 - **The file came through a chat app** (WhatsApp, Messenger…). These apps sometimes rename or damage APK files.
   Download it from [the releases page](https://github.com/hamouzIIpseity/edgewise-releases/releases/latest)
-  instead.
+  instead, opened in Chrome. The file is about 3.5 MB; a much smaller one is broken.
+- **A copy hides in another profile** (Secure Folder, Second Space, a work profile). Uninstall it there too.
+- If Play Protect blocks the install with no **Install anyway** option, it cannot be bypassed on that phone.
 
-Still stuck? [Open an issue](https://github.com/hamouzIIpseity/edgewise-releases/issues/new/choose) with your phone model and the exact message.
+Still stuck? [Open an issue](https://github.com/hamouzIIpseity/edgewise-releases/issues/new/choose) with your phone model and a screenshot of the message.
 
 ## Set up
 
 Open Edgewise. The **Getting started** card on the home screen walks you through each step.
 
-- **Notification access** and the **accessibility service**: Edgewise needs them to read
-  notifications and to draw on the screen edge.
-- **Is the switch greyed out?** On Android 13 and newer this is normal for an app installed by
-  hand. Go to Settings › Apps › Edgewise › **⋮** (top right) › **Allow restricted settings**, then
-  come back and turn the switch on.
+- The **accessibility service**, then **notification access**: Edgewise needs them to draw on the
+  screen edge and to read notifications.
+- **Edgewise is greyed out, or Android says “Restricted setting”?** On Android 13 and newer this is
+  normal for an app installed by hand. Tap the greyed Edgewise entry once, then go to Settings › Apps ›
+  Edgewise › **⋮** (top right) › **Allow restricted settings**, come back and turn it on. The ⋮ option
+  only appears after that first tap.
 - **Set the battery to unrestricted**, or the phone may stop Edgewise after a while:
   - Samsung: Settings › Apps › Edgewise › Battery › Unrestricted.
   - Xiaomi: Settings › Apps › Edgewise. Turn Autostart on and set Battery saver to No restrictions.
@@ -84,7 +96,8 @@ Open Edgewise. The **Getting started** card on the home screen walks you through
 
 Then use **Send a test** on the home screen to get a test notification.
 
-The app follows your phone's language: English or French.
+The app follows your phone's language: English or French. On Android 13 and newer, a phone in another
+language gets English; on older phones it shows French.
 
 ## Update
 
@@ -151,9 +164,19 @@ de raccourcis invisibles sur le bord de l'écran.
 
 ## Vie privée
 
-Edgewise **n'a pas accès à Internet** : il ne demande pas cette autorisation à Android, donc rien ne
-peut quitter le téléphone. Il n'y a ni compte, ni pub, ni traqueur. Il lit vos notifications
-seulement pour les afficher sur le bord.
+Edgewise **n'a pas accès à Internet** : il ne demande pas cette autorisation à Android, donc il ne peut
+rien envoyer de lui-même. Il n'y a ni compte, ni pub, ni traqueur.
+
+| Ce qu'Edgewise utilise | Pourquoi |
+|---|---|
+| Accès aux notifications | Lit chaque notification (app, expéditeur, texte) pour allumer le bord et afficher le message. Rien n'est gardé, sauf si vous activez l'Historique, qui reste sur le téléphone. |
+| Service d'accessibilité | Dessine les lueurs par-dessus les autres apps, lance les actions de vos raccourcis et fait glisser les bannières des apps qui ont une lueur. Il lit où sont les fenêtres, pas ce que vous tapez ou lisez. |
+| Téléphone et contacts (facultatif) | Demandés seulement si vous créez un panneau d'appel ou un raccourci d'appel. |
+| Modifier les paramètres système (facultatif) | Demandé seulement pour les raccourcis de luminosité ou de rotation. |
+
+Seul ce que vous choisissez de partager quitte le téléphone : un fichier de réglages que vous exportez (il
+peut contenir les noms et numéros d'un panneau d'appel), un diagnostic que vous copiez, ou ce que vous
+envoyez à une app d'automatisation.
 
 ## Installer (cinq minutes environ)
 
@@ -187,19 +210,25 @@ Si Android dit que l'application n'a pas été installée, même après **Instal
   refuse encore, ouvrez l'APK depuis l'appli Fichiers plutôt que depuis une messagerie.
 - **Le fichier est passé par une messagerie** (WhatsApp, Messenger…). Ces applis renomment ou abîment parfois
   les APK. Téléchargez-le plutôt depuis
-  [la page des versions](https://github.com/hamouzIIpseity/edgewise-releases/releases/latest).
+  [la page des versions](https://github.com/hamouzIIpseity/edgewise-releases/releases/latest), ouverte
+  dans Chrome. Le fichier fait environ 3,5 Mo ; s'il est beaucoup plus petit, il est abîmé.
+- **Une copie se cache dans un autre profil** (Dossier sécurisé, Second espace, profil pro). Désinstallez-la
+  là aussi.
+- Si Play Protect bloque l'installation sans proposer **Installer quand même**, on ne peut pas passer outre
+  sur ce téléphone.
 
-Toujours bloqué ? [Ouvrez un ticket](https://github.com/hamouzIIpseity/edgewise-releases/issues/new/choose) avec le modèle du téléphone et le message exact.
+Toujours bloqué ? [Ouvrez un ticket](https://github.com/hamouzIIpseity/edgewise-releases/issues/new/choose) avec le modèle du téléphone et une capture d'écran du message.
 
 ## Mise en route
 
 Ouvrez Edgewise : la carte **Mise en route** de l'Accueil vous guide pas à pas.
 
-- **Accès aux notifications** et **service d'accessibilité** : Edgewise en a besoin pour lire les
-  notifications et dessiner sur le bord de l'écran.
-- **Interrupteur grisé ?** C'est normal sur Android 13 et plus pour une appli installée à la main.
-  Allez dans Paramètres › Applis › Edgewise › **⋮** (en haut à droite) › **Autoriser les paramètres
-  restreints**, puis revenez activer l'interrupteur.
+- Le **service d'accessibilité**, puis l'**accès aux notifications** : Edgewise en a besoin pour
+  dessiner sur le bord de l'écran et lire les notifications.
+- **Edgewise est grisé, ou Android affiche « Paramètre restreint » ?** C'est normal sur Android 13 et plus
+  pour une appli installée à la main. Touchez une fois Edgewise grisé, puis allez dans Paramètres ›
+  Applis › Edgewise › **⋮** (en haut à droite) › **Autoriser les paramètres restreints**, revenez et
+  activez-le. L'option ⋮ n'apparaît qu'après ce premier toucher.
 - **Batterie sans restriction**, sinon le téléphone peut couper Edgewise au bout d'un moment :
   - Samsung : Paramètres › Applis › Edgewise › Batterie › Non restreinte.
   - Xiaomi : Paramètres › Applis › Edgewise. Activez le démarrage auto et réglez l'économiseur de
@@ -209,7 +238,8 @@ Ouvrez Edgewise : la carte **Mise en route** de l'Accueil vous guide pas à pas.
 
 Ensuite, **Envoyer un test** sur l’Accueil vous envoie une notification d'essai.
 
-L'appli suit la langue du téléphone : français ou anglais.
+L'appli suit la langue du téléphone : français ou anglais. Sur Android 13 et plus, un téléphone dans une
+autre langue l'affiche en anglais ; sur les plus anciens, en français.
 
 ## Mettre à jour
 
