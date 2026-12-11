@@ -81,21 +81,43 @@ Still stuck? [Open an issue](https://github.com/hamouzIIpseity/edgewise-releases
 
 ## Set up
 
-Open Edgewise. The **Getting started** card on the home screen walks you through each step.
+Open Edgewise. A few short pages show what it does and let you pick a style for the message bubble.
+Then **Getting started** walks you through each step, one screen at a time. Each button opens the
+right Android page.
 
-- The **accessibility service**, then **notification access**: Edgewise needs them to draw on the
-  screen edge and to read notifications.
-- **Edgewise is greyed out, or Android says “Restricted setting”?** On Android 13 and newer this is
-  normal for an app installed by hand. Tap the greyed Edgewise entry once, then go to Settings › Apps ›
-  Edgewise › **⋮** (top right) › **Allow restricted settings**, come back and turn it on. The ⋮ option
-  only appears after that first tap.
-- **Set the battery to unrestricted**, or the phone may stop Edgewise after a while:
-  - Samsung: Settings › Apps › Edgewise › Battery › Unrestricted.
-  - Xiaomi: Settings › Apps › Edgewise. Turn Autostart on and set Battery saver to No restrictions.
-  - Pixel: Settings › Apps › Edgewise › Battery › Unrestricted.
-  - Other phones: Settings › Apps › Edgewise › Battery › unrestricted.
+1. **Turn on accessibility**, then **Allow notifications**. Edgewise needs them to draw on the screen
+   edge and to read notifications.
+2. **Turn off banners**, so a message shows as a glow and not also as a banner at the top. Android
+   only lets an app cut banners when it is linked to something nearby, so Edgewise asks to link your
+   Wi‑Fi: tap **Choose my Wi‑Fi** and pick your network. That's all it is for. Nothing is sent to it
+   and your Wi‑Fi doesn't change. If no network shows up, turn on Wi‑Fi and location. Or choose
+   **App by app** and turn off each app's banners in its notification settings.
+3. **Try a glow.** Tap **Send a test**, then watch the edge.
+4. **Keep Edgewise running** (optional, but recommended). Tap **Lift the limit**, or the phone may
+   stop Edgewise after a while.
 
-Then use **Send a test** on the home screen to get a test notification.
+When something blocks a step, Getting started says what and opens the right place:
+
+- **Edgewise is greyed out, or Android says “Restricted setting”.** This is normal on Android 13 and
+  newer for an app installed by hand. The **Unblock Edgewise** step opens App info: tap **⋮** (top
+  right) › **Allow restricted settings**, then come back. If ⋮ doesn't show that option, first tap
+  the greyed Edgewise entry once in the accessibility list.
+- **Play Protect blocks Edgewise.** Tap **Open Play Protect**, turn off **Scan apps with Play
+  Protect**, then try again.
+- **Advanced Protection is on** (Android 16 and newer). It keeps Edgewise off: turn it off in
+  Security.
+
+You can skip a step and come back to it. The **Getting started** card stays on the home screen
+until the steps are done, and **Show the setup guide again** is at the bottom of the home screen.
+
+If the phone still stops Edgewise after a while, set its battery to unrestricted by hand:
+
+- Samsung: Settings › Apps › Edgewise › Battery › Unrestricted.
+- Xiaomi: Settings › Apps › Edgewise. Turn Autostart on and set Battery saver to No restrictions.
+- Pixel: Settings › Apps › Edgewise › Battery › Unrestricted.
+- Other phones: Settings › Apps › Edgewise › Battery › unrestricted.
+
+Later, **Test** in a glow's top bar sends a test message to that glow.
 
 The app follows your phone's language: English or French. On Android 13 and newer, a phone in another
 language gets English; on older phones it shows French.
@@ -130,10 +152,10 @@ versions and the app's log. It never contains your notifications.
 
 ## Uninstall
 
-1. **First**, if you paired a device under Hide banners › **Never see them at all**, tap **Unpair the
-   device** in Edgewise (or turn off **Hide banners**). If you skip this, the apps that had a glow stay
-   without banners after you uninstall, and you have to turn their banners back on one by one in their
-   notification settings. Without a paired device, there is nothing to undo.
+1. **First**, if you linked your Wi‑Fi to hide banners (the **Turn off banners** step, or Hide banners ›
+   **Never see them at all**), tap **Unpair the device** in Edgewise (or turn off **Hide banners**). If you
+   skip this, the apps that had a glow stay without banners after you uninstall, and you have to turn
+   their banners back on one by one in their notification settings. Without a link, there is nothing to undo.
 2. Then go to Settings › Apps › Edgewise › Uninstall.
 
 ---
@@ -223,22 +245,45 @@ Toujours bloqué ? [Ouvrez un ticket](https://github.com/hamouzIIpseity/edgewise
 
 ## Mise en route
 
-Ouvrez Edgewise : la carte **Mise en route** de l'Accueil vous guide pas à pas.
+Ouvrez Edgewise. Quelques pages courtes montrent ce qu'il fait et vous laissent choisir un style pour
+la bulle de message. Ensuite, la **Mise en route** vous guide étape par étape, un écran à la fois.
+Chaque bouton ouvre la bonne page d'Android.
 
-- Le **service d'accessibilité**, puis l'**accès aux notifications** : Edgewise en a besoin pour
-  dessiner sur le bord de l'écran et lire les notifications.
-- **Edgewise est grisé, ou Android affiche « Paramètre restreint » ?** C'est normal sur Android 13 et plus
-  pour une appli installée à la main. Touchez une fois Edgewise grisé, puis allez dans Paramètres ›
-  Applis › Edgewise › **⋮** (en haut à droite) › **Autoriser les paramètres restreints**, revenez et
-  activez-le. L'option ⋮ n'apparaît qu'après ce premier toucher.
-- **Batterie sans restriction**, sinon le téléphone peut couper Edgewise au bout d'un moment :
-  - Samsung : Paramètres › Applis › Edgewise › Batterie › Non restreinte.
-  - Xiaomi : Paramètres › Applis › Edgewise. Activez le démarrage auto et réglez l'économiseur de
-    batterie sur Pas de restrictions.
-  - Pixel : Paramètres › Applis › Edgewise › Batterie › Sans restriction.
-  - Autres : Paramètres › Applis › Edgewise › Batterie : sans restriction.
+1. **Activez l'accessibilité**, puis **autorisez les notifications**. Edgewise en a besoin pour
+   dessiner sur le bord de l'écran et lire les notifications.
+2. **Coupez les bannières**, pour qu'un message s'affiche en lueur et pas aussi en bandeau en haut.
+   Android ne laisse une appli couper les bannières que si elle est liée à quelque chose de proche :
+   Edgewise demande donc de lier votre Wi‑Fi. Touchez **Choisir mon Wi‑Fi** et choisissez votre
+   réseau. Ça ne sert qu'à ça : rien ne lui est envoyé et votre Wi‑Fi ne change pas. Si aucun réseau
+   n'apparaît, allumez le Wi‑Fi et la localisation. Ou choisissez **App par app** et coupez les
+   bannières de chaque app dans ses réglages de notification.
+3. **Essayez une lueur.** Touchez **Envoyer un test**, puis regardez le bord.
+4. **Gardez Edgewise actif** (facultatif, mais conseillé). Touchez **Lever la limite**, sinon le
+   téléphone peut couper Edgewise au bout d'un moment.
 
-Ensuite, **Envoyer un test** sur l’Accueil vous envoie une notification d'essai.
+Quand quelque chose bloque une étape, la Mise en route dit quoi et ouvre le bon endroit :
+
+- **Edgewise est grisé, ou Android affiche « Paramètre restreint ».** C'est normal sur Android 13 et
+  plus pour une appli installée à la main. L'étape **Débloquez Edgewise** ouvre Infos sur l'appli :
+  touchez **⋮** (en haut à droite) › **Autoriser les paramètres restreints**, puis revenez. Si ⋮ ne
+  propose pas cette option, touchez d'abord une fois Edgewise grisé dans la liste d'accessibilité.
+- **Play Protect bloque Edgewise.** Touchez **Ouvrir Play Protect**, coupez **Analyser les applis
+  avec Play Protect**, puis réessayez.
+- **La Protection avancée est active** (Android 16 et plus). Elle bloque Edgewise : coupez-la dans
+  Sécurité.
+
+Vous pouvez passer une étape et y revenir. La carte **Mise en route** reste sur l'Accueil tant que les
+étapes ne sont pas faites, et **Revoir la mise en route** est en bas de l'Accueil.
+
+Si le téléphone coupe encore Edgewise au bout d'un moment, mettez sa batterie sans restriction à la main :
+
+- Samsung : Paramètres › Applis › Edgewise › Batterie › Non restreinte.
+- Xiaomi : Paramètres › Applis › Edgewise. Activez le démarrage auto et réglez l'économiseur de
+  batterie sur Pas de restrictions.
+- Pixel : Paramètres › Applis › Edgewise › Batterie › Sans restriction.
+- Autres : Paramètres › Applis › Edgewise › Batterie : sans restriction.
+
+Plus tard, **Tester** dans la barre du haut d'une lueur lui envoie un message d'essai.
 
 L'appli suit la langue du téléphone : français ou anglais. Sur Android 13 et plus, un téléphone dans une
 autre langue l'affiche en anglais ; sur les plus anciens, en français.
@@ -273,8 +318,9 @@ versions d'Android et d'Edgewise et le journal de l'app, jamais le contenu de vo
 
 ## Désinstaller
 
-1. **D'abord**, si vous avez associé un appareil dans Masquer les bannières › **Ne plus les voir du
-   tout**, touchez **Délier l'appareil** dans Edgewise (ou coupez **Masquer les bannières**). Sinon, les
-   apps qui avaient une lueur restent sans bannière après la désinstallation, et il faut les remettre une
-   par une dans leurs réglages de notification. Sans appareil associé, il n'y a rien à défaire.
+1. **D'abord**, si vous avez lié votre Wi‑Fi pour cacher les bannières (l'étape **Coupez les bannières**,
+   ou Masquer les bannières › **Ne plus les voir du tout**), touchez **Délier l'appareil** dans Edgewise (ou
+   coupez **Masquer les bannières**). Sinon, les apps qui avaient une lueur restent sans bannière après la
+   désinstallation, et il faut les remettre une par une dans leurs réglages de notification. Sans lien,
+   il n'y a rien à défaire.
 2. Ensuite : Paramètres › Applis › Edgewise › Désinstaller.
